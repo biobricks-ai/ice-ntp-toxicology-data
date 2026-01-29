@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "NTP ICE Data Downloads",
+  "url": "https://ice.ntp.niehs.nih.gov/DATASETDESCRIPTION",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "NTP Integrated Chemical Environment (ICE)",
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "citation": "NTP Interagency Center for the Evaluation of Alternative Toxicological Methods (NICEATM). Integrated Chemical Environment (ICE)."
+}

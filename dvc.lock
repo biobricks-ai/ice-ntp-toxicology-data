@@ -1,0 +1,94 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 3c2527abe5fd6d5e8a203be32b01cd54
+      size: 1061
+    outs:
+    - path: download/acute_dermal.xlsx
+      hash: md5
+      md5: b113052e3dbf3d9763700e04499ecda3
+      size: 366220
+    - path: download/acute_inhalation.xlsx
+      hash: md5
+      md5: bbe4924ad4405d1b620d5b430590591c
+      size: 939393
+    - path: download/acute_oral.xlsx
+      hash: md5
+      md5: d12a63effc0b1dab04ee4a688a166c5e
+      size: 2927630
+    - path: download/cancer.xlsx
+      hash: md5
+      md5: 75a8ec0e2edb8137c51cc8ffb8130b2b
+      size: 1798983
+    - path: download/dart.xlsx
+      hash: md5
+      md5: 0a5161aa63fb0379835bbcde3b560bdb
+      size: 14395458
+    - path: download/endocrine.xlsx
+      hash: md5
+      md5: f436f4dd64dd817002e42c5de1c3e58b
+      size: 3155859
+    - path: download/eye_irritation.xlsx
+      hash: md5
+      md5: 13d0849e16061d57fbebb788447f40fa
+      size: 407229
+    - path: download/skin_irritation.xlsx
+      hash: md5
+      md5: c6c572ba2250dc9c8f91a421e591ef48
+      size: 932441
+    - path: download/skin_sensitization.xlsx
+      hash: md5
+      md5: 7b187eb4c7412de78b034fac2442110b
+      size: 3557335
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/acute_dermal.xlsx
+      hash: md5
+      md5: b113052e3dbf3d9763700e04499ecda3
+      size: 366220
+    - path: download/acute_inhalation.xlsx
+      hash: md5
+      md5: bbe4924ad4405d1b620d5b430590591c
+      size: 939393
+    - path: download/acute_oral.xlsx
+      hash: md5
+      md5: d12a63effc0b1dab04ee4a688a166c5e
+      size: 2927630
+    - path: download/cancer.xlsx
+      hash: md5
+      md5: 75a8ec0e2edb8137c51cc8ffb8130b2b
+      size: 1798983
+    - path: download/dart.xlsx
+      hash: md5
+      md5: 0a5161aa63fb0379835bbcde3b560bdb
+      size: 14395458
+    - path: download/endocrine.xlsx
+      hash: md5
+      md5: f436f4dd64dd817002e42c5de1c3e58b
+      size: 3155859
+    - path: download/eye_irritation.xlsx
+      hash: md5
+      md5: 13d0849e16061d57fbebb788447f40fa
+      size: 407229
+    - path: download/skin_irritation.xlsx
+      hash: md5
+      md5: c6c572ba2250dc9c8f91a421e591ef48
+      size: 932441
+    - path: download/skin_sensitization.xlsx
+      hash: md5
+      md5: 7b187eb4c7412de78b034fac2442110b
+      size: 3557335
+    - path: stages/02_build.py
+      hash: md5
+      md5: 2c5307ad6526aef2cfeb5a00e286aac1
+      size: 2515
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: e40741de5c274e7f0c4ff220cc0eef56
+      size: 16817655

@@ -1,0 +1,86 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "columns": [
+    {
+      "name": "record_id",
+      "description": "Unique number identifying the record",
+      "dataType": "string"
+    },
+    {
+      "name": "data_type",
+      "description": "Data type identifier (e.g., in vivo, in vitro)",
+      "dataType": "string"
+    },
+    {
+      "name": "casrn",
+      "@type": "cheminf:CHEMINF_000446",
+      "description": "CAS Registry Number",
+      "dataType": "string"
+    },
+    {
+      "name": "dtxsid",
+      "description": "DSSTox Substance ID",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "chemical_name",
+      "description": "Chemical Name",
+      "dataType": "string"
+    },
+    {
+      "name": "endpoint",
+      "description": "Toxicity endpoint",
+      "dataType": "string"
+    },
+    {
+      "name": "species",
+      "@type": "obo:OBI_0100026",
+      "description": "Species used in the assay",
+      "dataType": "string"
+    },
+    {
+      "name": "sex",
+      "description": "Sex of the organism",
+      "dataType": "string"
+    },
+    {
+      "name": "response",
+      "@type": "schema:QuantitativeValue",
+      "description": "Measured response value",
+      "dataType": "string"
+    },
+    {
+      "name": "response_unit",
+      "@type": "schema:unitCode",
+      "description": "Unit of the response",
+      "dataType": "string"
+    },
+    {
+      "name": "assay",
+      "@type": "obo:OBI_0000070",
+      "description": "Assay used",
+      "dataType": "string"
+    },
+    {
+      "name": "reference",
+      "description": "Source reference",
+      "dataType": "string"
+    },
+    {
+      "name": "source_file",
+      "description": "Original file name the record came from",
+      "dataType": "string"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "@context": {"@vocab": "https://schema.org/"},
+  "@type": "CreativeWork",
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "usageInfo": "Data from the US Government (NTP) is generally in the public domain."
+}

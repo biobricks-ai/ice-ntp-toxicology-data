@@ -1,0 +1,32 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "ice-ntp-toxicology-data",
+  "description": "The Integrated Chemical Environment (ICE) provides high-quality data from animal and non-animal tests for chemical safety evaluation. Datasets cover endpoints such as acute oral toxicity, skin sensitization, and endocrine disruption.",
+  "keywords": ["toxicology", "chemical safety", "acute toxicity", "skin sensitization", "endocrine disruption", "NTP", "ICE"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {
+    "@type": "Organization",
+    "name": "BioBricks.ai"
+  },
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Toxicology Assays",
+  "variableMeasured": [
+    {"@type": "PropertyValue", "name": "LD50"},
+    {"@type": "PropertyValue", "name": "AC50"},
+    {"@type": "PropertyValue", "name": "Skin Sensitization"}
+  ]
+}

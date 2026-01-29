@@ -1,0 +1,30 @@
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+      - stages/01_download.py
+    outs:
+      - download/acute_oral.xlsx
+      - download/acute_dermal.xlsx
+      - download/acute_inhalation.xlsx
+      - download/skin_sensitization.xlsx
+      - download/endocrine.xlsx
+      - download/cancer.xlsx
+      - download/dart.xlsx
+      - download/eye_irritation.xlsx
+      - download/skin_irritation.xlsx
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+      - stages/02_build.py
+      - download/acute_oral.xlsx
+      - download/acute_dermal.xlsx
+      - download/acute_inhalation.xlsx
+      - download/skin_sensitization.xlsx
+      - download/endocrine.xlsx
+      - download/cancer.xlsx
+      - download/dart.xlsx
+      - download/eye_irritation.xlsx
+      - download/skin_irritation.xlsx
+    outs:
+      - brick/data.parquet
